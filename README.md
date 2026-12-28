@@ -36,6 +36,8 @@ python -m http.server 8000
 
 仓库里的 `miniapp-package/` 是一个完整的 MiniMax Code Mini App 包（`mcode.miniApp` schema v2），包含 Client 与 Node 两端 payload：
 
+包内的 `miniapp/client/client-api.ts` 与 `miniapp/node/miniapp-api.ts` 是可直接复制的 TypeScript 声明，改这个包时可以在编辑器里补全 Mini App API；它们只是类型声明，不影响运行。
+
 ```bash
 # 放进工作区的 miniapps/ 目录后
 miniapp publish
